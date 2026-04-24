@@ -1,0 +1,50 @@
+/* Corpo da página */
+body{
+    margin: 0;
+    background-color: #FFF5E1; /* tom bege claro */
+    font-family: Arial, sans-serif;
+}
+
+/* Div de título */
+.mortadela{
+    background-color: #8B0000; /* vermelho escuro */
+    padding: 60px 20px 40px 20px;
+    text-align: center;
+    border-radius: 15px;
+    color: antiquewhite;
+}
+
+/* Título */
+h1{
+    font-size: 40px;
+    margin: 0;
+    color: #FFEBCD; 
+}
+
+/* Subtítulo / descrição */
+#azeitona{
+    font-size: 20px;
+    margin-top: 10px;
+    color: #FFDAB9; 
+}
+
+/* div da foto*/
+.caixa1{
+    background-color: #FFF0F5; 
+    width: fit-content; /* tamanho da caixa acompanha a imagem */
+    padding: 15px; /* espaço entre a imagem e a borda */
+    border-radius: 15px;
+    margin: 40px auto; /* centraliza a caixa horizontalmente */
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2); /* sombra suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* foto do pablo*/
+#pablo{
+    width: 150px;  /* define largura fixa */
+    height: auto;  /* mantém proporção */
+    border-radius: 10px;
+    display: block;/* agora é um bloco próprio*/
+}
